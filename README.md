@@ -4,6 +4,8 @@ A simple command-line Hangman game built with Python, featuring a fantasy-themed
 
 ## About the Project
 
+I've been learning python for a long time and finally summoned the courage to publish my first project.
+
 This is one of my first Python projects, created as part of my journey into programming.
 
 The game randomly selects a word from a fantasy-themed vocabulary, and the player must guess the word one letter at a time before running out of attempts.
