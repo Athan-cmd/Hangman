@@ -84,6 +84,10 @@ while True:
         elif play_again == "y":
             break
 
-        else:
-            print("Please enter y or n.")
-            continue
+            else:
+                print("Please enter y or n.")
+                continue
+
+
+if __name__ == "__main__":
+    main()
