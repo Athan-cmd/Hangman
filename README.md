@@ -34,7 +34,7 @@ The game randomly selects a word from a fantasy-themed vocabulary, and the playe
 4. Run:
 
 ```bash
-python hangman.py
+python main.py
 ```
 
 ## What I Learned
